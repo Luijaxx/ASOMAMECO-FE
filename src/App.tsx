@@ -11,7 +11,11 @@ import DefaultLayout from "@/layouts/default";
 import Login from "./components/Login/login";
 import PasswordReset from "./components/Login/passwordreset";
 import PasswordRecovery from "./components/Login/passwordresettoken";
-
+import EventTable from "./components/Event/EventTable";
+import UserTable from "./components/User/UserTable";
+import LocationTable from "./components/Location/LocationTable";
+import LocationForm from "./components/Location/LocationForm";
+import EventForm from "./components/Event/EventForm";
 function App() {
   return (
     <DefaultLayout>
@@ -24,6 +28,14 @@ function App() {
       <Route element={<Login />} path="/login" />
       <Route element={<PasswordReset />} path="/passwordreset" />
       <Route element={<PasswordRecovery />} path="/recovery-password/:token" />
+      <Route element={<EventTable />} path="/events" />
+      <Route element={<UserTable />} path="/users" />
+      <Route element={<LocationTable />} path="/locations" />
+      <Route element={<LocationForm />} path="/locations/create" />
+      
+      <Route element={<LocationForm />} path="/locations/update/:id" />
+      <Route element={<EventForm />} path="/event/create" />
+      {/* Add more routes as needed */}
       
     </Routes>
     </DefaultLayout>
